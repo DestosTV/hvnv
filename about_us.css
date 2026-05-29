@@ -1,0 +1,143 @@
+*{
+    font-family: "minion-pro", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 30px;
+    background-image: url(images/fond_site.jpg);
+}
+
+body p{
+    font-size: 20px;
+}
+
+
+main p{
+    font-size: 25px;
+}
+
+.assos{
+    border: 3px solid black;
+    border-radius: 38px;
+    padding: 40px;
+    width: 700px;
+    height: auto;
+    text-align: center;
+    background-color: rgb(197, 232, 254);
+    margin-right: 20px;
+}
+
+.assos h1{
+    font-size: 37px;
+}
+
+.assos p{
+    font-size: 25px;
+}
+
+.vidassos{
+    margin: 20px;
+    flex: 0 0 auto;
+}
+
+.dessinanime{
+    border: 3px solid black;
+    border-radius: 38px;
+    padding: 40px;
+    width: 700px;
+    height: auto;
+    text-align: center;
+    background-color: rgb(197, 232, 254);
+    margin-right: 20px;
+}
+
+.dessinanime p{
+    font-size: 25px;
+}
+
+.dessinanime h1{
+    font-size: 37px;
+}
+
+.viddessinanime{
+    margin: 20px;
+    flex: 0 0 auto;
+}
+
+#qsnqfn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.colonne{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 40px;
+    margin-bottom: 170px;
+}
+
+.equipe{
+    border: 3px solid black;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    background-color: rgb(197, 232, 254);
+    padding: 40px;
+    border-radius: 38px;
+    margin-inline: 50px;
+}
+
+.equipe h1{
+    font-size: 40px;
+    padding-bottom: 20px ;
+    margin-top: 0;
+}
+
+.carte {
+    background-color: white;
+    width: 280px;
+    text-align: center;
+    border: 3px solid rgb(0, 0, 0);
+    transition: all 0.4s;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+    margin-left: 10px;
+    margin-bottom: 20px;
+    margin-right: 5px;
+    margin-top: 10px;
+    border-radius: 30px;
+    
+}
+
+.photo img {
+    width: 80%;
+    height: 80%; 
+    object-fit: cover;
+}
+
+#arrange{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#arrange::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+}
+
+.carte:hover{
+    background-image:linear-gradient(to bottom, rgba(20, 37, 169, 0.763),rgb(255, 255, 255));
+    transform: scale(1.06);
+}

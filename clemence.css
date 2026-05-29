@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+head {
+    font-family: 'Roboto', 'Arial', 'sans-serif';
+    line-height: 1.6;
+    background-color: #f7f8fc;
+}
+
+
+main {
+    background-color: rgb(217, 190, 243);
+}
+
+img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    margin: auto;
+    text-align: center;
+    border-radius: 15%;
+}
+h1 {
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    box-sizing: border-box;
+    padding-bottom: 30px;
+}
+
+p { 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.images img{
+    padding:25px;
+    height:350px;
+}
+
+main .images{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: rgb(217, 190, 243);
+    align-content: center;
+}
+
+.presentation {
+    border-color:rgb(166, 166, 219);
+    box-shadow: 0 2px 4px black ;
+}
+
+main div{
+    padding: 50px;
+    margin: 20px;
+    background-color:rgb(166, 166, 219);
+    border-radius: 3%;
+}
+
+.role {
+    border-color: rgb(166, 166, 219);
+    box-shadow: 0 2px 4px black;
+}
+
+.passions {
+border-color: rgb(135, 135, 215);
+box-shadow: 0 2px 4px black ;
+}
+
+main {
+    padding : 15px;
+}
+
+body {
+  background-image: url(images/fond_site.jpg);
+}

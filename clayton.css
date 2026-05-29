@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: chocolate;
+    background-image: url(images/fond_site.jpg);
+}
+
+main {
+    font-family: 'Poppins', sans-serif;
+}
+
+.videos {
+    height: 100vh;
+    position: relative;
+}
+
+video {
+    position: absolute; 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    z-index: 1; 
+}
+
+.contenu {
+    position: absolute; 
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%, -50%);
+    color: #850a0a; 
+    text-align: center; 
+    z-index: 2; 
+}
+
+
+.videos p {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: clamp(45px, 4vw, 40px); 
+    margin-top: 10px;
+}
+
+.videos h1 {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: clamp(102px, 4vw, 40px); 
+    line-height: 3;
+}
+
+.apropos {
+    background-color: rgb(202, 96, 19);
+    border: 2px solid rgba(0, 0, 0, 0.397);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 0px 0;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    position: relative; 
+    left: 0; 
+}
+
+.apropos h2 {
+    font-size: 70px;
+    color: #000000; 
+    text-align: justify; 
+    line-height: 2;
+    font-style: oblique;
+}
+
+.apropos h4 {
+    font-size: 50px;
+    color: #000000; 
+    text-align: justify; 
+    line-height: 2;
+    text-decoration: underline;
+}
+
+.apropos p {
+    color: #000000;
+    font-size: 30px;
+    line-height: 1.4; 
+    text-align: justify;
+}
+
+.role {
+    background-color: rgb(202, 96, 19);
+    border: 2px solid rgba(0, 0, 0, 0.397);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 30px 0;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    position: relative; 
+    left: 0; 
+}
+
+.role h2 {
+    font-size: 70px;
+    color: #000000; 
+    text-align: justify; 
+    line-height: 2;
+    font-style: oblique;
+}
+
+.role p {
+    color: #000000;
+    font-size: 30px;
+    line-height: 1.4; 
+    text-align: justify;
+}
+
+.pref {
+    background-color: rgb(202, 96, 19);
+    border: 2px solid rgba(0, 0, 0, 0.397);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 30px 0;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    position: relative; 
+    left: 0; 
+}
+
+.pref p {
+    color: #000000;
+    font-size: 30px;
+    line-height: 1.4; 
+    text-align: justify;
+}
+
+.pref h2 {
+    font-size: 70px;
+    color: #000000; 
+    text-align: justify; 
+    line-height: 2;
+    font-style: oblique;
+}
+
+
+.interet {
+    position: relative;
+}
+
+.menu {
+    width: 40vw; 
+    height: 76vh; 
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.6); 
+    margin: 5rem auto; 
+    overflow: hidden; 
+    object-fit: contain;
+}
+
+.img-menu {
+    display: flex; 
+    height: 100%; 
+    width: 500%; 
+    animation: scroll 25s ease-in-out infinite; 
+}
+
+.img-menu div {
+    flex: 0 0 20%; 
+    background-position: center; 
+    background-size: cover; 
+}
+
+#slide-1 {
+    background-image: url(images/clayton/81NXkrRgfLL.jpg);
+}
+
+#slide-2 {
+    background-image: url(images/clayton/EGS_LeagueofLegends_RiotGames_S1_2560x1440-80471666c140f790f28dff68d72c384b.jpg);
+}
+
+#slide-3 {
+    background-image: url(images/clayton/MV5BYmYxY2E3MjktYmIxNi00MGZiLWJlM2UtYjQ2ZTkwZDVmMDE2XkEyXkFqcGc@._V1_.jpg);
+}
+
+#slide-4 {
+    background-image: url(images/clayton/pizza_pepperoni.jpg);
+}
+
+
+.bouton {
+    background-color: white; 
+    width: 15px; 
+    height: 15px; 
+    border-radius: 15px; 
+    display: inline-block; 
+    margin: .3rem; 
+}
+
+.bouton-menu {
+    position: absolute; 
+    left: 45%; 
+    bottom: 0%;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0); 
+    }
+    20% {
+        transform: translateX(0); 
+    }
+    25% {
+        transform: translateX(-20%); 
+    }
+    45% {
+        transform: translateX(-20%); 
+    }
+    50% {
+        transform: translateX(-40%); 
+    }
+    70% {
+        transform: translateX(-40%); 
+    }
+    75% {
+        transform: translateX(-60%); 
+    }
+    95% {
+        transform: translateX(-60%); 
+    }
+    100% {
+        transform: translateX(0%); 
+    }
+
+}

@@ -1,0 +1,229 @@
+
+main { 
+    
+    background-color: white;
+    max-width: 450px;
+    margin: 200px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    background: rgb(255, 255, 255);
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);}
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    margin: 2px auto;
+    background-color: white;
+    border-radius: 10px;
+    background-image: url(images/fond_site.jpg);
+
+}
+
+*{font-family: "minion-pro", serif;
+font-weight: 400;
+font-style: normal;
+padding: 0;
+margin: 0;
+}
+
+footer {
+    width: 100%;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+#montant_don {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: 10px;
+}
+
+#montant_don:focus {
+    border-color: #88bdbc;
+    outline: none;
+}
+.menu li {
+    margin: 0 10px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #eef3f6;
+}
+
+#logo {
+    width: 60px;
+    height: auto;
+}
+
+#titre_cagnotte {
+    font-size: 2em;
+    margin-top: 20px;
+    color: #264653;
+    text-transform: uppercase;
+}
+
+.form-group {
+    margin: 20px auto;
+    width: 90%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center; 
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #264653;
+}
+
+.form-group input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #88bdbc;
+    outline: none;
+}
+
+#boutton_don,
+#boutton_effacer {
+    display: inline-block;
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: background-color 0.3s;
+}
+
+#button_don {
+    background-color: #88bdbc;
+    color: white;
+}
+
+#button_don:hover {
+    background-color: #264653;
+}
+
+#button_effacer {
+    background-color: #f7f8fc;
+    color: #333;
+    border: 1px solid #ccc;
+}
+
+#button_effacer:hover {
+    background-color: #d9e6f2;
+}
+
+#cb,
+#paypal,
+#oui,
+#non {
+    margin-right: 10px;
+}
+
+.payment-options {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+}
+.payment-option {
+    display: flex;
+    align-items: center;
+    
+}
+
+
+input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    vertical-align: middle; 
+}
+
+label {
+    display: inline-flex;
+    
+   
+align-items: center;
+    gap: 8px; 
+}
+
+main div {
+    margin-bottom: 20px;
+    text-align: center; /
+}
+
+#motivations_section {
+    margin: 20px auto;
+    width: 90%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#motivations_section textarea {
+    height: 120px; 
+    resize: none;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.button-container {
+    display: flex;
+    justify-content: flex-end; 
+    margin-top: 10px; 
+}
+
+#button_envoyer {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #88bdbc;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+#button_envoyer:hover {
+    background-color: #264653;
+}
+

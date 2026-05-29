@@ -1,0 +1,89 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/fond_site.jpg);
+}
+
+#questionnaire, #social-media {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+form label, form input, form textarea, form button {
+    display: block;
+    width: calc(100% - 20px); /* Ajustement pour centrer avec des marges */
+    margin: 0 auto 15px; /* Centrage horizontal et espacement vertical */
+    text-align: left; /* Alignement des étiquettes et des champs */
+}
+
+form input, form textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Évite tout dépassement des bordures */
+}
+
+form button {
+    background-color: #333; /* Même couleur que "Retour en haut" */
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px; /* Taille similaire au bouton "Retour en haut" */
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #555; /* Même effet de survol */
+}
+
+#social-media h2 {
+    margin-bottom: 20px; /* Espace entre le titre et les liens */
+}
+
+#social-media .social-links {
+    display: inline-block; /* Centrage des liens */
+    text-align: left; /* Alignement du texte des liens */
+}
+
+#social-media .social-links a:hover {
+    color: #555;
+}
+
+
+/* Scroll to Top Button */
+#btnScrollToTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+#btnScrollToTop:hover {
+    background-color: #555;
+}

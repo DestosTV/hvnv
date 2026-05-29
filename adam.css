@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "minion-pro", serif;
+}
+
+body {
+    background-image: url(images/fond_site.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #fff;
+    margin: 0;
+}
+
+main {
+    max-width: 800px;
+    margin: 50px auto 0; /* Espace sous la banderole */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
+
+
+/* Section "Qui suis-je ?" */
+#about {
+    text-align: center; /* Centre le titre et le contenu */
+    margin-bottom: 50px; /* Espace entre les sections */
+    color : black;
+}
+
+#about h2 {
+    margin-bottom: 20px; /* Ajoute un espace sous le titre */
+}
+
+#about div { /* Nouveau conteneur pour l'image et le texte */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap; /* Permet un retour à la ligne sur petits écrans */
+    gap: 20px; /* Espace entre l'image et le texte */
+    margin-top: 20px;
+}
+
+#about img {
+    flex: 1; /* L'image prend une partie de l'espace */
+    max-width: 45%; /* Limite la taille de l'image */
+    border-radius: 10px; /* Bordures arrondies */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* Légère ombre */
+    border: 2px solid #fff; /* Bordure blanche autour de l'image */
+}
+
+#about p {
+    flex: 2; /* Le texte prend deux parties de l'espace */
+    text-align: justify; /* Justifie le texte */
+    line-height: 1.6; /* Meilleure lisibilité */
+    color : black;
+}
+
+/* Section "Centres d'intérêts" */
+#interests {
+    text-align: center;
+    margin-top: 50px;
+    color : black;
+}
+
+#interests > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Espacement entre les colonnes */
+    flex-wrap: wrap; /* Gère les petits écrans */
+    margin-top: 20px;
+}
+
+#interests img {
+    flex: 1;
+    max-width: 45%;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    border: 2px solid #fff;
+}
+
+#btnScrollToTop {
+    display: none;
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 99;
+    font-size: 1rem;
+    background-image: url('Banderole.jpg');
+    border: none;
+    border-radius: 0.5rem;
+    color: #fff;
+    padding: 1rem;
+    cursor: pointer;
+}
+
+#btnScrollToTop:hover {
+    color: royalblue;
+    transition: 0.6s ease;
+}
+
+.banderol2 {
+    background-image: url('Banderole.jpg');
+    color: #fff;
+    margin-top: 5rem;
+    padding: 2rem;
+}
+
+main h1 {
+    text-align: center;
+    font-size: 60px;
+    color: rgba(18, 13, 13, 0.806);
+}
